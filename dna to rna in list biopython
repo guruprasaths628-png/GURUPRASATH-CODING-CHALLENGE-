@@ -1,0 +1,13 @@
+dnasequence=["ATGCATT","ATGOD","ATGCTAGC","DAD","ATGHU","ATGHFD","AATGADD","ATGCIN","ATGHGET","ATGGC"]
+for d in dnasequence:
+    for n in d:
+        if n!='A' and n!='T' and n!='G' and n!='C':
+          print("seq=",d,"invalid")
+          break
+    else:
+        print("seq=",d,"valid")
+        print("dna to rna is converted")
+        r=d.replace("T","U")
+        print(r)
+       
+
