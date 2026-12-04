@@ -1,0 +1,32 @@
+
+numbers = [10, 20, 30, 40, 20]
+
+print("Original List:", numbers)
+
+numbers.append(50)
+print("After Append:", numbers)
+
+numbers.insert(1, 15)
+print("After Insert:", numbers)
+
+numbers.reverse()
+print("After Reverse:", numbers)
+
+numbers.remove(20)
+print("After Remove:", numbers)
+
+numbers.pop(2)
+print("After Pop:", numbers)
+
+numbers.sort()
+print("After Sort:", numbers)
+
+print("Count of 20:", numbers.count(20))
+
+print("Index of 30:", numbers.index(30))
+
+numbers.extend([60, 70])
+print("After Extend:", numbers)
+
+numbers.clear()
+print("After Clear:", numbers)
