@@ -1,5 +1,5 @@
-start = 10
-end = 50
+start = int(input("start value:" ))
+end = int(input("end value:" ))
 num = max(2, start)
 primes = []
 while num <= end:
