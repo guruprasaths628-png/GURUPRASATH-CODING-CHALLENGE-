@@ -1,0 +1,13 @@
+start = 10
+end = 50
+num = max(2, start)
+primes = []
+while num <= end:
+    divisor = 2
+    is_prime = True
+    while divisor * divisor <= num:
+        # Sets is_prime to False if num is divisible, without using 'if'
+        is_prime = is_prime and (num % divisor != 0)
+        divisor += 1
+    is_prime and primes.append(num)
+    num += 1
