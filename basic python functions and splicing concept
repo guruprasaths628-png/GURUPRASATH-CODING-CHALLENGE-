@@ -1,0 +1,26 @@
+student=['arjun','guru','karthik']
+print(student[0])
+student.append("ram")
+print(student)
+student.insert(2,"akhil")
+print(student)
+student.sort()
+print(student)
+student.reverse()
+print(student)
+student.remove("arjun")
+print(student)
+del student[1]
+print(student)
+student.pop()
+print(student)
+print(len(student))
+num=[1,3,3,4,54,56]
+print(3 in num)
+print(num[1:4])
+print(num[::-1])
+print(num[:4])
+print(num[4:])
+print(3 in num)
+print(num.count(3))
+
