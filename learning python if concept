@@ -1,0 +1,26 @@
+name=input("enter name:")
+school=input("enter school's place:")
+age=int(input("enter age :" ))
+'''if age>=18 and age<=21:
+    print("eligible")
+else:
+    print("ineligible")'''
+'''if age>18 or  age<21 or age==22:
+    print("eligible")
+else:
+    print("ineligible")'''
+if name=="guru":
+    print("correct")
+    
+    if school=="coimbatore":
+        print("correct place")
+            
+        if age>18:
+             print("elgible")
+        else:
+            print("ineligible")
+    else:
+        print(" not correct place")
+else:
+    print("incorrect")
+        
