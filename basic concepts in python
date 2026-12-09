@@ -1,0 +1,54 @@
+#print odd or even using ternary operator
+
+'''n=int(input("enter value:"))
+s="even" if n%2==0 else "odd"
+print(s)'''
+
+#packing and unpacking
+'''dna=("car","bus","lorry")
+print(dna)
+dnas=("guru","12","sms")
+name,age,ins=dnas
+print(name)
+print(age)
+print(ins)'''
+
+#dictionary
+'''bio={"name":"mithun",
+     "age":"25",
+     "job":"prof"}
+print(bio)
+print(bio["name"])
+print(bio["age"])
+print(bio["job"])
+print(bio.keys())
+print(bio.items())
+bio.pop("name")
+print(bio)
+bio["age"]="24"
+print(bio)
+bio["college"]="gct"
+print(bio)'''
+
+
+
+#while
+'''count=0
+while count<10:
+    print(count)
+    count=count+1'''
+
+
+# break and continue
+'''for i in range(10):
+   if i==4:
+     break
+print(i)'''
+
+for i in range(10):
+    if i == 4:
+        continue
+    print(i)
+
+
+
