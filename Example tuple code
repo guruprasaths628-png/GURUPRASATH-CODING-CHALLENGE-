@@ -1,0 +1,17 @@
+
+students = ("Arun", "Bala", "Guru", "Kumar")
+marks = (75, 35, 20, 45)
+
+print("STUDENT DETAILS")
+
+for i in range(len(students)):
+    print(students[i], ":", marks[i])
+
+    if marks[i] >= 45:
+        print("Pass")
+    else:
+        print("Fail")
+
+print("Total students:", len(students))
+
+print("Highest mark:", max(marks))
