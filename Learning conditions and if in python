@@ -1,0 +1,15 @@
+marks = (85, 0, 72, 0, 90, 65, 40)
+
+for i in marks:
+
+    if i == 0:
+        continue
+
+    if i < 50:
+        print("Failed:", i)
+        break
+
+    print("Passed:", i)
+
+else:
+    print("All students passed")
