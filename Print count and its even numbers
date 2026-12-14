@@ -1,0 +1,24 @@
+numbers = (3, 8, 0, 12, 5, 18, 7, 22, 9)
+
+count = 0
+
+for i in numbers:
+
+    if i == 0:
+        continue
+
+    if i % 2 == 0:
+        count = count + 1
+        print(i, "Even")
+
+    else:
+        print(i, "Odd")
+
+    if count == 3:
+        print("Three even numbers found!")
+        break
+
+else:
+    print("Loop completed")
+
+print("Final count:", count)
