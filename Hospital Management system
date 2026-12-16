@@ -1,0 +1,39 @@
+patients = []
+
+def add_patient():
+    name = input("Enter patient name: ")
+    age = int(input("Enter patient age: "))
+    disease = input("Enter disease: ")
+
+    record = (name, age, disease)
+    patients.append(record)
+
+    print("Record added successfully")
+
+
+def display():
+    for p in patients:
+        print("Name:", p[0])
+        print("Age:", p[1])
+        print("Disease:", p[2])
+
+
+while True:
+    print("\n1. Add Patient")
+    print("2. Display Records")
+    print("3. Exit")
+
+    choice = int(input("Enter choice: "))
+
+    if choice == 1:
+        add_patient()
+
+    elif choice == 2:
+        display()
+
+    elif choice == 3:
+        print("Thank you")
+        break
+
+    else:
+        print("Invalid choice")
