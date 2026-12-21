@@ -1,0 +1,15 @@
+students = {}
+
+for i in range(3):
+    name = input("Enter student name: ")
+    mark = int(input("Enter mark: "))
+
+    if mark >= 45:
+        students[name] = "Pass"
+    else:
+        students[name] = "Fail"
+
+print("\nStudent Results")
+
+for name, result in students.items():
+    print(name, ":", result)
