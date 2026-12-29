@@ -1,0 +1,12 @@
+w1="how"
+w2="do"
+w3="you?"
+print(w1+" "+w2+" "+w3)
+
+#basic code
+print("Also try Visualize to understand code.")
+bill= 47.28
+tip = bill*0.15
+total=bill+tip
+share = total/2
+print("Each person needs to pay:" + str(share))
